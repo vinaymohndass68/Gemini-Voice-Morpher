@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Voice Morpher",
+  "description": "An application to transcribe speech from one audio source (recorded or uploaded) and synthesize it using a selected pre-built Gemini voice.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
